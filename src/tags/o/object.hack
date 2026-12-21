@@ -2,11 +2,11 @@
 /**
  * This file is generated. Do not modify it manually!
  */
-namespace HTL\HTMLStream;
+use type HTL\HTMLStream\HTMLElementBase;
 use namespace HTL\SGMLStream;
 use type HTL\Pragma\Pragmas;
 
-<<file: Pragmas(vec['PhaLinters', 'digest:d5078f3263958d7e1262'])>>
+<<file: Pragmas(vec['PhaLinters', 'digest:67c7a2ac3fce060caecc'])>>
 
 /**
  * @see https://html.spec.whatwg.org/multipage/#the-object-element
