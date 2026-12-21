@@ -2,12 +2,16 @@
 namespace HTL\HTMLStream\Tests;
 
 use namespace HTL\TestChain;
-use type HTL\HTMLStream\embed;
+use type HTL\HTMLStream\{embed, object};
 use function HTL\Expect\expect;
 
 <<TestChain\Discover>>
 function object_test(TestChain\Chain $chain)[]: TestChain\Chain {
   return $chain->group(__FUNCTION__)
+    ->testAsync('render_imported_object', async ()[defaults] ==> {
+      $element = <object />;
+      expect(await $element->toHTMLStringAsync())->toEqual('<object></object>');
+    })
     ->testAsync('spread_embed_into_object', async ()[defaults] ==> {
       $embed = <embed src="movie.mp4" width={640} />;
       $object =
